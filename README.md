@@ -4,7 +4,7 @@
 
 *Recupera una frase semilla BIP39 dañada o incompleta. Todo ocurre en tu ordenador.* (Español abajo.)
 
-This repository only hosts the downloadable builds of Brote. Get the latest version from [Releases](https://github.com/alejandrocordon/brote/releases/latest).
+Website: [alejandrocordon.com/brote](https://alejandrocordon.com/brote/). This repository only hosts the downloadable builds of Brote. Get the latest version from [Releases](https://github.com/alejandrocordon/brote/releases/latest).
 
 ## Privacy first
 
@@ -33,7 +33,7 @@ Universal build (Intel and Apple Silicon). Each release lists the SHA-256 of its
 
 ## Español
 
-Este repositorio solo aloja las versiones descargables de Brote. Descarga la última desde [Releases](https://github.com/alejandrocordon/brote/releases/latest).
+Web: [alejandrocordon.com/brote/es](https://alejandrocordon.com/brote/es/). Este repositorio solo aloja las versiones descargables de Brote. Descarga la última desde [Releases](https://github.com/alejandrocordon/brote/releases/latest).
 
 ### Lo primero, la privacidad
 
